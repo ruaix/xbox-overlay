@@ -5,7 +5,9 @@
 ![效果预览](./preview.png)
 
 ## 直接下载使用
-前往右侧 **[Releases](https://github.com/ruaix/xbox-overlay/releases)** 页面下载最新的 `XboxOverlay.exe`，无需安装、无需 OBS、无需浏览器，双击即可运行。
+点击这里直接下载 Windows 64 位单文件版：👉 **[下载 XboxOverlay.exe](https://github.com/ruaix/xbox-overlay/raw/main/XboxOverlay.exe)**
+
+无需安装、无需 OBS、无需浏览器，下载后双击即可运行。
 
 ## 核心特性
 - **真·像素级透明背景 + 始终置顶 + 鼠标穿透**：默认左键自由拖动摆放位置，右键手柄或右下角系统托盘图标可打开完整中文菜单。
